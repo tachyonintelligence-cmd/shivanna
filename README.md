@@ -1,2 +1,5 @@
-# shivanna
-Digital visiting card — Shivanna [cb:840ca52d-f310-447f-8461-81099934923d]
+# Shivanna — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/shivanna/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
